@@ -2,8 +2,6 @@
 
 "An index of all my repositories"
 
----
-
 ## Devices
 
 These are all the devices I have, I am not exactly rich, so I am trying to get most out of these ones.
@@ -12,13 +10,9 @@ These are all the devices I have, I am not exactly rich, so I am trying to get m
 2. Thinkpad T15 Gen 2 with Debian(trixie) on it.
 3. Various cellphones.
 
----
-
 ## Passion
 
 Game development, Linux Kernels, Networks.
-
----
 
 ## Index
 
