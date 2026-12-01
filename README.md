@@ -1,2 +1,14 @@
 # Introduction
 "An index of all my repositories"
+
+## Devices
+
+These are all the devices I have, I am not exactly rich, so I am trying to get most out of these ones.
+
+1. Asus TUF F15 with RTX 3050 Discrete.
+2. Thinkpad T15 Gen 2 with Debian(trixie) on it.
+3. Various cellphones.
+
+## Passion
+
+Game development, Linux Kernels, Networks.
