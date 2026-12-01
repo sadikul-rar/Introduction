@@ -22,7 +22,7 @@ Game development, Linux Kernels, Networks.
 
 ## Index
 
-### 1. [https://github.com/sadikul-rar/Linux](URL "Linux")
+### 1. [Linux](URL "https://github.com/sadikul-rar/Linux")
 
 My journey through linux
 
